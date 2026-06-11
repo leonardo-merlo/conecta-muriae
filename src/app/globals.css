@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --surface2: #f7f8fa;
+  --border: #e6e9ee;
+  --border2: #cbd5e1;
+  --text: #15181e;
+  --text2: #4b5563;
+  --text3: #8a94a3;
+  --primary: #1a56db;
+  --primary-dark: #1648b8;
+  --primary-soft: #e9effc;
+  --green-b: #e3f5ea;
+  --green-t: #15803d;
+  --amber-b: #fdf0dc;
+  --amber-t: #b45309;
+  --red-b: #fde8e8;
+  --red-t: #c81e1e;
+  --blue-b: #e9effc;
+  --blue-t: #1a56db;
+  --gray-b: #eef0f3;
+  --gray-t: #6b7280;
+  --note-b: #fdf3c7;
+  --chip: #e7ebef;
+  --wa-bg: #efe9e1;
+  --wa-in: #ffffff;
+  --wa-out: #d9fdd3;
+  --wa-text: #111b21;
+  --wa-meta: #667781;
+}
+
+.dark {
+  --bg: #0f1117;
+  --surface: #1a1d27;
+  --surface2: #1f2332;
+  --border: #2a2f40;
+  --border2: #3a4055;
+  --text: #e8eaf0;
+  --text2: #9da5b8;
+  --text3: #5c6478;
+  --primary: #3d74f7;
+  --primary-dark: #2c63e6;
+  --primary-soft: #1a2d5a;
+  --green-b: #0d2e1a;
+  --green-t: #4ade80;
+  --amber-b: #2e1f06;
+  --amber-t: #fbbf24;
+  --red-b: #2e0d0d;
+  --red-t: #f87171;
+  --blue-b: #1a2d5a;
+  --blue-t: #60a5fa;
+  --gray-b: #1f2332;
+  --gray-t: #9da5b8;
+  --chip: #1f2332;
+  --wa-bg: #0b141a;
+  --wa-in: #1f2c34;
+  --wa-out: #005c4b;
+  --wa-text: #e9edef;
+  --wa-meta: #8696a0;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Instrument Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+
+input, select, textarea, button { font-family: inherit; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
+::-webkit-scrollbar-track { background: transparent; }
+
+@keyframes cm-pop {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-pop { animation: cm-pop 0.18s ease; }
